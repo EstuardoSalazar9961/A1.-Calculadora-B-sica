@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora Básica</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1 class="sr-only">Calculadora Básica</h1>
+    <div class="calculator" role="application" aria-label="Calculadora básica">
+      <input
+        id="display"
+        class="display"
+        type="text"
+        value="0"
+        inputmode="decimal"
+        aria-label="Pantalla de la calculadora"
+        readonly
+      />
+      <div class="keys" id="keys">
+        <button type="button" class="key key-func" data-action="clear" aria-label="Limpiar">C</button>
+        <button type="button" class="key key-op" data-action="divide" aria-label="Dividir">÷</button>
+        <button type="button" class="key key-op" data-action="multiply" aria-label="Multiplicar">×</button>
+        <button type="button" class="key key-op" data-action="subtract" aria-label="Restar">−</button>
+
+        <button type="button" class="key" data-digit="7">7</button>
+        <button type="button" class="key" data-digit="8">8</button>
+        <button type="button" class="key" data-digit="9">9</button>
+        <button type="button" class="key key-op" data-action="add" aria-label="Sumar">+</button>
+
+        <button type="button" class="key" data-digit="4">4</button>
+        <button type="button" class="key" data-digit="5">5</button>
+        <button type="button" class="key" data-digit="6">6</button>
+        <button type="button" class="key key-equals equals-span" data-action="equals" aria-label="Igual">=</button>
+
+        <button type="button" class="key" data-digit="1">1</button>
+        <button type="button" class="key" data-digit="2">2</button>
+        <button type="button" class="key" data-digit="3">3</button>
+
+        <button type="button" class="key key-zero zero-span" data-digit="0">0</button>
+              </div>
+    </div>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
